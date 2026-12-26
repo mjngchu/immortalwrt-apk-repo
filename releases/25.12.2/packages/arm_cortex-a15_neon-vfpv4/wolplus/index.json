@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "architecture": "arm_cortex-a15_neon-vfpv4",
+  "packages": {
+    "luci-app-wolplus": "1.1-r20230724",
+    "luci-i18n-wolplus-zh-cn": "0.261220.62456"
+  }
+}

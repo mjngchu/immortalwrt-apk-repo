@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "architecture": "arm_cortex-a15_neon-vfpv4",
+  "packages": {
+    "luci-app-socat": "1.1-r3",
+    "luci-i18n-socat-zh-cn": "0.261218.41919"
+  }
+}

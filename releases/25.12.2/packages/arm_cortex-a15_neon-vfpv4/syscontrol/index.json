@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "architecture": "arm_cortex-a15_neon-vfpv4",
+  "packages": {
+    "luci-app-syscontrol": "1.0.1-r1",
+    "luci-i18n-syscontrol-zh-cn": "0"
+  }
+}
