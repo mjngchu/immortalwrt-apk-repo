@@ -4,6 +4,6 @@
   "packages": {
     "luci-app-podkop": "0.26122026-r1",
     "luci-i18n-podkop-zh-cn": "26.350.31675~f0c4158",
-    "podkop": "0.26122026-r1"
+    "podkop": "0.28122026-r2"
   }
 }
